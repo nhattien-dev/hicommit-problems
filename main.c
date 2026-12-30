@@ -16,8 +16,8 @@ void swap(int *a, int *b)
   if (a > b)
   {
      int temp = *a;
-      *b = *a;
-      *a = temp;
+      *a = *b;
+      *b = temp;
   }
 }
 void sort3(int *a, int *b, int *c)
