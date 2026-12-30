@@ -1,11 +1,43 @@
-// HICOMMIT TEMPLATE FOR C
 #include <stdio.h>
 
+int isPrime(int x);
+void printPrimes(int n);
 int main() {
-    
-    /*
-        Your code goes here. Happy coding!
-    */
-
+  int n;
+  scanf("%d",&n);
+  printPrimes(n);
+  
+  return 0;
+}
+int isPrime(int x)
+{
+  int i;
+  if (x < 2)
+  {
     return 0;
+  }
+  for (i = 2; i < x;i++)
+  {
+     if (n % i == 0)
+     {
+       return 0;
+     }
+  }
+  return 1;
+}
+
+void printPrimes(int n)
+{
+  int i;
+  if (n < 2)
+  {
+    return 0;
+  }
+  for (i = 0;i < n;i++)
+  {
+     if (isPrime)
+     {
+       printf("%d ",i);
+     }
+  }
 }
