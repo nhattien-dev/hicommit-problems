@@ -36,9 +36,16 @@ void printPrimes(int n)
   {
     for (i = 0;i <= n;i++)
     {
-       if (isPrime(i))
+       if (i == 2)
        {
-         printf("%d ",i);
+         printf("2");
+       }
+       else
+       {
+           if (isPrime(i))
+           {
+             printf(" %d",i);
+           }
        }
     }
   }
