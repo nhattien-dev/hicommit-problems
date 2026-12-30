@@ -1,11 +1,14 @@
-// HICOMMIT TEMPLATE FOR C
 #include <stdio.h>
 
+double average(int a, int b, int c);
 int main() {
-    
-    /*
-        Your code goes here. Happy coding!
-    */
+  int a,b,c;
+  scanf("%d%d%d",&a,&b,&c);
+  printf("%.2lf",average(a,b,c));
+  return 0;
+}
 
-    return 0;
+double average(int a, int b, int c)
+{
+  return (double)((a+2*b+3*c) / 6.0);
 }
