@@ -17,6 +17,7 @@ void swap(int *a, int *b)
   {
      int temp = *a;
       *b = *a;
+      *a = temp;
   }
 }
 void sort3(int *a, int *b, int *c)
