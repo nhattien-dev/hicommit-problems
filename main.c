@@ -6,7 +6,6 @@ int main() {
   int n;
   scanf("%d",&n);
   printPrimes(n);
-  
   return 0;
 }
 int isPrime(int x)
