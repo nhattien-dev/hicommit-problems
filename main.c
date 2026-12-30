@@ -18,5 +18,5 @@ int digitSum(int n)
     tong+= temp % 10;
     temp/=10;
   }
-  reuturn tong;
+  return tong;
 }
