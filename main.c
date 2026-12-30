@@ -11,7 +11,7 @@ int main() {
 
 int digitSum(int n)
 {
-  int tong;
+  int tong = 0;
   while (n <= 0)
   {
     tong+= n % 10;
