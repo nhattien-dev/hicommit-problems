@@ -1,6 +1,6 @@
 #include <stdio.h>
 int max2(int a,int b);
-int max3(int a,int b);
+int max3(int a,int b,int c);
 
 int main() {
   int a,b,c;
