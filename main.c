@@ -25,12 +25,12 @@ void sort3(int *a, int *b, int *c)
   {
     swap(a,b);
   }
-  if (*b > *c)
-  {
-    swap(b,c);
-  }
   if (*a > *c)
   {
     swap(a,c);
+  }
+  if (*b > *c)
+  {
+    swap(b,c);
   }
 }
