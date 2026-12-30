@@ -11,11 +11,12 @@ int main() {
 
 int digitSum(int n)
 {
+  int temp = n;
   int tong = 0;
-  while (n <= 0)
+  while (temp > 0)
   {
-    tong+= n % 10;
-    n/=10;
+    tong+= temp % 10;
+    temp/=10;
   }
   reuturn tong;
 }
